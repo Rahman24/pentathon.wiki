@@ -1,3 +1,6 @@
-Welcome to the pentathon wiki!
 
-This is about the creation of webpage for claiming warranties very much easily, making it a complete online process without worrying about the need to call for the need to call for service center...In this Users can register themselves with their product and   
+Hello!!!
+
+Welcome To our Easy peasy Warranty Claiming Site...
+
+       We are here with a webpage which can make your products warranty claiming process in just one click... This one click will provide your entire product details and it will help you to resolve your product complaints, once your product registered with us, you can track the warranty status of your product and also you can get day by day update of your product once your product is registered for any warranty service from our website...
